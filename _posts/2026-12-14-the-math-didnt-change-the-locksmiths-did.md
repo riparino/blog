@@ -12,7 +12,7 @@ Then on December 5, Anthropic and OpenAI put out a joint statement. Their resear
 
 Read that literally and nothing actually broke this month. A weakness that had been sitting in the math the whole time got found, and it got found by a kind of searcher that didn't exist a few years ago. Most of this post follows from that.
 
-I'm not going to guess at the technique. The labs aren't publishing it, the people who would know aren't talking, and a blog post speculating about it helps nobody. What I want to do is put the month in context. I'm writing for the engineers who will do the migration work, and also for everyone else who has been reading headlines that swing between "AI broke the internet" and "nothing to see here." Neither one is right.
+I don't know what technique the labs used, and since none of them have published it and the people who could say aren't saying, I'd rather not add another round of guesswork to the pile. What seems more useful is putting this month in context, both for the engineers who will end up doing the migration work and for anyone who has spent the last few weeks reading headlines that swing between "AI broke the internet" and "nothing to see here," when the truth is less dramatic than either.
 
 ## What cryptography actually promises
 
