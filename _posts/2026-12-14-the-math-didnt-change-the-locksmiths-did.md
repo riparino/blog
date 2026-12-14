@@ -1,6 +1,6 @@
 ---
 title: "The Math Didn't Change, the Locksmiths Did"
-date: 2026-12-12 05:00:00 -0800
+date: 2026-12-14 05:00:00 -0800
 tags: [cryptography, post-quantum, ai, pki, security operations]
 ---
 
